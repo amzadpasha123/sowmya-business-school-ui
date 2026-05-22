@@ -1,6 +1,5 @@
 # sowmya-business-school-ui
 Modern business school admissions landing page and UI concepts
-# Sowmya Business School UI
 
 A modern admissions landing page concept designed for next-generation business schools and higher education brands.
 
